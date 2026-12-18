@@ -1,0 +1,31 @@
+qid	query	variant	official	type	overlap
+Q1	Southie bus routes to downtown	Southie	South Boston	nickname	no
+Q2	Eastie Blue Line delays	Eastie	East Boston	nickname	no
+Q3	JP Orange Line elevator outage	JP	Jamaica Plain	nickname	initials
+Q4	Gov Center elevator access	Gov Center	Government Center	shortened	yes
+Q5	Comm Ave bike lanes	Comm Ave	Commonwealth Avenue	shortened	yes
+Q6	D branch shuttle buses	D branch	Green Line D branch	shorthand	yes
+Q7	Mass Pike Allston project	Mass Pike	Massachusetts Turnpike	structure	partial
+Q8	Green Line stop for the Pru	the Pru	Prudential Center	structure	partial
+Q9	Scollay Square redevelopment history	Scollay Square	Government Center	former	no
+Q10	Worchester commuter rail schedule	Worchester	Worcester	misspelling	yes
+Q11	Purple Line train	Purple Line	MBTA Commuter Rail	shorthand	no
+Q12	high-speed line trolley schedule	high-speed line	Mattapan Line	shorthand	no
+Q13	Red Line stops in Dot	Dot	Dorchester	nickname	partial
+Q14	DTX station	DTX	Downtown Crossing	shortened	initials
+Q15	RL Shuttles	RL	Red Line	shorthand	initials
+Q16	Dudley station bus routes	Dudley	Nubian	former	no
+Q17	RMV Leominister	Leominister	Leominster	misspelling	yes
+Q18	OL slow zones	OL	Orange Line	shorthand	initials
+Q19	LMA shuttles	LMA	Longwood Medical Area	acronym	initials
+Q20	MFA boston trains	MFA	Museum of Fine Arts	acronym	initials
+Q21	BBY station	BBY	Back Bay station	acronym	initials
+Q22	Boston MPO careers	Boston MPO	Boston Region Metropolitan Planning Organization	acronym	initials
+Q23	Mystic River Bridge tolls	Mystic River Bridge	Tobin Bridge	former	no
+Q24	FleetCenter parking	FleetCenter	TD Garden	former	no
+Q25	Wellsley Hills train station parking	Wellsley Hills	Wellesley Hills	misspelling	yes
+Q26	Newton Center green line stop	Newton Center	Newton Centre	misspelling	yes
+Q27	Mass Ave Bridge Bike Lanes	Mass Ave Bridge	Harvard Bridge	structure	partial
+Q28	height of The Hancock	The Hancock	200 Clarendon Street	former	no
+Q29	ferry to The Cape	The Cape	Cape Cod	shortened	yes
+Q30	cheapest way to get to Logan	Logan	Boston Logan International Airport	shortened	yes

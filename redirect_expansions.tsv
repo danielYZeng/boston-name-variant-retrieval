@@ -1,0 +1,31 @@
+qid	original	expanded	redirects_used
+Q1	Southie bus routes to downtown	Southie bus routes to downtown Bus	bus routes -> Bus
+Q2	Eastie Blue Line delays	Eastie Blue Line delays	(none)
+Q3	JP Orange Line elevator outage	JP Orange Line elevator outage	(none)
+Q4	Gov Center elevator access	Gov Center elevator access Government	Gov -> Government
+Q5	Comm Ave bike lanes	Comm Ave bike lanes Commonwealth Avenue Bicycle	Comm Ave -> Commonwealth Avenue (Boston); bike -> Bicycle
+Q6	D branch shuttle buses	D branch shuttle buses Shuttle bus	shuttle buses -> Shuttle bus
+Q7	Mass Pike Allston project	Mass Pike Allston project Massachusetts Turnpike	Mass Pike -> Massachusetts Turnpike
+Q8	Green Line stop for the Pru	Green Line stop for the Pru	(none)
+Q9	Scollay Square redevelopment history	Scollay Square redevelopment history	(none)
+Q10	Worchester commuter rail schedule	Worchester commuter rail schedule Commuting	commuter -> Commuting
+Q11	Purple Line train	Purple Line train	(none)
+Q12	high-speed line trolley schedule	high-speed line trolley schedule List of high-speed railway lines	high-speed line -> List of high-speed railway lines
+Q13	Red Line stops in Dot	Red Line stops in Dot	(none)
+Q14	DTX station	DTX station	(none)
+Q15	RL Shuttles	RL Shuttles	(none)
+Q16	Dudley station bus routes	Dudley station bus routes Bus	bus routes -> Bus
+Q17	RMV Leominister	RMV Leominister	(none)
+Q18	OL slow zones	OL slow zones	(none)
+Q19	LMA shuttles	LMA shuttles	(none)
+Q20	MFA boston trains	MFA boston trains	(none)
+Q21	BBY station	BBY station	(none)
+Q22	Boston MPO careers	Boston MPO careers	(none)
+Q23	Mystic River Bridge tolls	Mystic River Bridge tolls Tobin Bridge	Mystic River Bridge -> Tobin Bridge
+Q24	FleetCenter parking	FleetCenter parking TD Garden	FleetCenter -> TD Garden
+Q25	Wellsley Hills train station parking	Wellsley Hills train station parking	(none)
+Q26	Newton Center green line stop	Newton Center green line stop Newton Centre, Massachusetts	Newton Center -> Newton Centre, Massachusetts
+Q27	Mass Ave Bridge Bike Lanes	Mass Ave Bridge Bike Lanes Harvard Bridge Bicycle	Mass Ave Bridge -> Harvard Bridge; Bike -> Bicycle
+Q28	height of The Hancock	height of The Hancock John Hancock Center	The Hancock -> John Hancock Center
+Q29	ferry to The Cape	ferry to The Cape	(none)
+Q30	cheapest way to get to Logan	cheapest way to get to Logan	(none)

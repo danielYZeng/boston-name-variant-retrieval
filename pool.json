@@ -1,0 +1,2388 @@
+{
+ "Q1": {
+  "D00896": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00187": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00211": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00135": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00014": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01257": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00055": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D01259": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01255": [
+   "bm25",
+   "redirects"
+  ],
+  "D00266": [
+   "bm25",
+   "llm",
+   "ngram"
+  ],
+  "D00073": [
+   "llm"
+  ],
+  "D00369": [
+   "ngram"
+  ],
+  "D00865": [
+   "ngram"
+  ],
+  "D01823": [
+   "redirects"
+  ]
+ },
+ "Q2": {
+  "D00898": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01744": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00182": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00015": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D03359": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00120": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D03119": [
+   "bm25",
+   "redirects"
+  ],
+  "D00979": [
+   "bm25",
+   "redirects"
+  ],
+  "D01949": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00156": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00345": [
+   "llm",
+   "ngram"
+  ],
+  "D00069": [
+   "llm"
+  ],
+  "D00097": [
+   "llm"
+  ],
+  "D00081": [
+   "ngram"
+  ],
+  "D00082": [
+   "ngram"
+  ],
+  "D00077": [
+   "ngram"
+  ],
+  "D00030": [
+   "ngram"
+  ],
+  "D00351": [
+   "ngram"
+  ]
+ },
+ "Q3": {
+  "D00032": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00066": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00068": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00797": [
+   "bm25",
+   "redirects"
+  ],
+  "D00434": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00392": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00384": [
+   "bm25",
+   "redirects"
+  ],
+  "D00069": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00063": [
+   "bm25",
+   "redirects"
+  ],
+  "D00051": [
+   "bm25",
+   "redirects"
+  ],
+  "D01734": [
+   "llm"
+  ],
+  "D00190": [
+   "llm"
+  ],
+  "D00061": [
+   "llm"
+  ],
+  "D00059": [
+   "llm"
+  ],
+  "D00067": [
+   "llm"
+  ],
+  "D00058": [
+   "llm"
+  ],
+  "D00070": [
+   "llm"
+  ],
+  "D00985": [
+   "llm"
+  ],
+  "D00074": [
+   "ngram"
+  ],
+  "D00900": [
+   "ngram"
+  ],
+  "D03361": [
+   "ngram"
+  ],
+  "D00064": [
+   "ngram"
+  ],
+  "D00060": [
+   "ngram"
+  ]
+ },
+ "Q4": {
+  "D03026": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00900": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00912": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00797": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00817": [
+   "bm25",
+   "redirects"
+  ],
+  "D00901": [
+   "bm25",
+   "redirects"
+  ],
+  "D00032": [
+   "bm25"
+  ],
+  "D00042": [
+   "bm25"
+  ],
+  "D00304": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D03008": [
+   "bm25"
+  ],
+  "D00397": [
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01697": [
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00357": [
+   "llm"
+  ],
+  "D01596": [
+   "llm",
+   "ngram"
+  ],
+  "D00288": [
+   "llm"
+  ],
+  "D00593": [
+   "ngram"
+  ],
+  "D00029": [
+   "ngram"
+  ],
+  "D00431": [
+   "ngram"
+  ],
+  "D00484": [
+   "ngram"
+  ],
+  "D00254": [
+   "redirects"
+  ]
+ },
+ "Q5": {
+  "D00903": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00261": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00281": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00922": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00236": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D01255": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00902": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00602": [
+   "bm25"
+  ],
+  "D00419": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00423": [
+   "bm25",
+   "llm"
+  ],
+  "D00509": [
+   "llm",
+   "redirects"
+  ],
+  "D00388": [
+   "llm",
+   "redirects"
+  ],
+  "D00277": [
+   "llm"
+  ],
+  "D00917": [
+   "ngram"
+  ],
+  "D03359": [
+   "ngram"
+  ],
+  "D00909": [
+   "ngram"
+  ]
+ },
+ "Q6": {
+  "D03348": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00126": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00335": [
+   "bm25",
+   "llm"
+  ],
+  "D00911": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00014": [
+   "bm25",
+   "llm",
+   "ngram"
+  ],
+  "D00336": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00192": [
+   "bm25",
+   "llm",
+   "ngram"
+  ],
+  "D03358": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00124": [
+   "bm25",
+   "llm",
+   "ngram"
+  ],
+  "D03359": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00064": [
+   "llm"
+  ],
+  "D00102": [
+   "llm"
+  ],
+  "D03345": [
+   "ngram",
+   "redirects"
+  ],
+  "D00865": [
+   "redirects"
+  ],
+  "D00576": [
+   "redirects"
+  ],
+  "D00369": [
+   "redirects"
+  ]
+ },
+ "Q7": {
+  "D00905": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01292": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00298": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00163": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00337": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D02031": [
+   "bm25"
+  ],
+  "D00210": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00086": [
+   "bm25",
+   "ngram"
+  ],
+  "D00904": [
+   "bm25",
+   "ngram"
+  ],
+  "D00340": [
+   "bm25"
+  ],
+  "D01959": [
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01017": [
+   "llm",
+   "redirects"
+  ],
+  "D00164": [
+   "llm",
+   "redirects"
+  ],
+  "D00183": [
+   "llm",
+   "redirects"
+  ],
+  "D01388": [
+   "ngram"
+  ],
+  "D02023": [
+   "ngram"
+  ]
+ },
+ "Q8": {
+  "D01331": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D02038": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00147": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00127": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00911": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01295": [
+   "bm25",
+   "redirects"
+  ],
+  "D00900": [
+   "bm25",
+   "redirects"
+  ],
+  "D00091": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00114": [
+   "bm25",
+   "redirects"
+  ],
+  "D00133": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00139": [
+   "llm"
+  ],
+  "D00906": [
+   "llm"
+  ],
+  "D01321": [
+   "llm"
+  ],
+  "D01324": [
+   "llm"
+  ],
+  "D00801": [
+   "llm"
+  ],
+  "D00880": [
+   "llm"
+  ],
+  "D00273": [
+   "llm"
+  ],
+  "D00108": [
+   "ngram"
+  ],
+  "D00090": [
+   "ngram"
+  ],
+  "D00087": [
+   "ngram"
+  ]
+ },
+ "Q9": {
+  "D00330": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00334": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00907": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00328": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00079": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D01692": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00216": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00311": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00303": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00264": [
+   "bm25",
+   "redirects"
+  ],
+  "D02146": [
+   "llm",
+   "ngram"
+  ],
+  "D03108": [
+   "ngram"
+  ],
+  "D01366": [
+   "ngram"
+  ],
+  "D00178": [
+   "ngram"
+  ],
+  "D00312": [
+   "ngram"
+  ]
+ },
+ "Q10": {
+  "D00631": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00642": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00633": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00636": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00637": [
+   "bm25",
+   "redirects"
+  ],
+  "D00638": [
+   "bm25",
+   "ngram"
+  ],
+  "D00640": [
+   "bm25",
+   "ngram"
+  ],
+  "D00634": [
+   "bm25",
+   "llm",
+   "ngram"
+  ],
+  "D00641": [
+   "bm25"
+  ],
+  "D00632": [
+   "bm25"
+  ],
+  "D00340": [
+   "llm",
+   "ngram"
+  ],
+  "D01571": [
+   "llm"
+  ],
+  "D01282": [
+   "llm"
+  ],
+  "D01292": [
+   "llm"
+  ],
+  "D01959": [
+   "llm"
+  ],
+  "D00008": [
+   "llm"
+  ],
+  "D00614": [
+   "llm"
+  ],
+  "D01497": [
+   "ngram"
+  ],
+  "D01274": [
+   "ngram",
+   "redirects"
+  ],
+  "D01270": [
+   "redirects"
+  ],
+  "D01264": [
+   "redirects"
+  ],
+  "D00004": [
+   "redirects"
+  ],
+  "D00917": [
+   "redirects"
+  ]
+ },
+ "Q11": {
+  "D00360": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00359": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01906": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D01673": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00341": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D03300": [
+   "bm25",
+   "redirects"
+  ],
+  "D03260": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D01065": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D03045": [
+   "bm25",
+   "redirects"
+  ],
+  "D01331": [
+   "bm25",
+   "redirects"
+  ],
+  "D00797": [
+   "llm"
+  ],
+  "D00817": [
+   "llm"
+  ],
+  "D00631": [
+   "llm"
+  ],
+  "D00642": [
+   "llm"
+  ],
+  "D00633": [
+   "llm"
+  ],
+  "D00636": [
+   "llm"
+  ],
+  "D00637": [
+   "llm"
+  ],
+  "D03270": [
+   "ngram"
+  ],
+  "D02865": [
+   "ngram"
+  ],
+  "D02132": [
+   "ngram"
+  ]
+ },
+ "Q12": {
+  "D00025": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01491": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00077": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00082": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00026": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00081": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00085": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00364": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00018": [
+   "bm25",
+   "ngram"
+  ],
+  "D00102": [
+   "bm25",
+   "redirects"
+  ],
+  "D00342": [
+   "llm"
+  ],
+  "D00796": [
+   "llm"
+  ],
+  "D00028": [
+   "llm"
+  ],
+  "D02956": [
+   "ngram"
+  ],
+  "D00340": [
+   "ngram"
+  ],
+  "D01246": [
+   "ngram"
+  ],
+  "D00083": [
+   "redirects"
+  ]
+ },
+ "Q13": {
+  "D01259": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01275": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00359": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00002": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D03359": [
+   "bm25",
+   "redirects"
+  ],
+  "D00357": [
+   "bm25",
+   "redirects"
+  ],
+  "D00266": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00036": [
+   "bm25",
+   "redirects"
+  ],
+  "D00039": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D03358": [
+   "bm25",
+   "redirects"
+  ],
+  "D00045": [
+   "llm"
+  ],
+  "D00343": [
+   "llm"
+  ],
+  "D00035": [
+   "llm"
+  ],
+  "D01532": [
+   "llm"
+  ],
+  "D00032": [
+   "llm"
+  ],
+  "D00046": [
+   "llm"
+  ],
+  "D01257": [
+   "ngram"
+  ],
+  "D01262": [
+   "ngram"
+  ],
+  "D02519": [
+   "ngram"
+  ],
+  "D02521": [
+   "ngram"
+  ],
+  "D01282": [
+   "ngram"
+  ],
+  "D00896": [
+   "ngram"
+  ]
+ },
+ "Q14": {
+  "D00032": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00365": [
+   "bm25",
+   "redirects"
+  ],
+  "D01293": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D01571": [
+   "bm25",
+   "redirects"
+  ],
+  "D00062": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00050": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00075": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00145": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00064": [
+   "bm25",
+   "redirects"
+  ],
+  "D01939": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D01619": [
+   "llm"
+  ],
+  "D00040": [
+   "llm"
+  ],
+  "D00302": [
+   "llm"
+  ],
+  "D00067": [
+   "llm"
+  ],
+  "D00181": [
+   "llm"
+  ],
+  "D00073": [
+   "llm"
+  ],
+  "D00162": [
+   "llm"
+  ],
+  "D03120": [
+   "llm"
+  ],
+  "D00896": [
+   "llm"
+  ],
+  "D02143": [
+   "ngram"
+  ],
+  "D00076": [
+   "ngram"
+  ],
+  "D01279": [
+   "ngram"
+  ]
+ },
+ "Q15": {
+  "D00911": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01834": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00363": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00865": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00576": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00369": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D03360": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01965": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D03359": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00626": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00048": [
+   "llm"
+  ],
+  "D03348": [
+   "ngram"
+  ],
+  "D03358": [
+   "ngram"
+  ],
+  "D00192": [
+   "ngram"
+  ]
+ },
+ "Q16": {
+  "D00055": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01823": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00056": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00067": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D01257": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00308": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00326": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00102": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D01255": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00123": [
+   "bm25",
+   "redirects"
+  ],
+  "D01797": [
+   "llm",
+   "ngram"
+  ],
+  "D01786": [
+   "llm"
+  ],
+  "D01259": [
+   "llm"
+  ],
+  "D00061": [
+   "llm"
+  ],
+  "D01812": [
+   "llm"
+  ],
+  "D01532": [
+   "ngram"
+  ],
+  "D00358": [
+   "ngram"
+  ]
+ },
+ "Q17": {
+  "D00914": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00910": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00916": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00915": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00337": [
+   "bm25",
+   "redirects"
+  ],
+  "D00001": [
+   "bm25",
+   "redirects"
+  ],
+  "D00002": [
+   "bm25",
+   "redirects"
+  ],
+  "D00003": [
+   "bm25",
+   "redirects"
+  ],
+  "D00004": [
+   "bm25",
+   "redirects"
+  ],
+  "D00005": [
+   "bm25",
+   "redirects"
+  ],
+  "D00347": [
+   "llm"
+  ],
+  "D01004": [
+   "llm"
+  ],
+  "D02558": [
+   "llm"
+  ],
+  "D00346": [
+   "llm",
+   "ngram"
+  ],
+  "D03198": [
+   "llm"
+  ],
+  "D02740": [
+   "llm",
+   "ngram"
+  ],
+  "D00412": [
+   "ngram"
+  ],
+  "D02581": [
+   "ngram"
+  ],
+  "D02736": [
+   "ngram"
+  ],
+  "D02578": [
+   "ngram"
+  ],
+  "D02617": [
+   "ngram"
+  ]
+ },
+ "Q18": {
+  "D03362": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00344": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01923": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01612": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D01613": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D01926": [
+   "bm25",
+   "redirects"
+  ],
+  "D01914": [
+   "bm25",
+   "redirects"
+  ],
+  "D01650": [
+   "bm25",
+   "redirects"
+  ],
+  "D00334": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00912": [
+   "bm25",
+   "redirects"
+  ],
+  "D01259": [
+   "llm"
+  ],
+  "D00911": [
+   "llm"
+  ],
+  "D00277": [
+   "llm"
+  ],
+  "D01286": [
+   "llm"
+  ],
+  "D00917": [
+   "llm"
+  ],
+  "D00178": [
+   "ngram"
+  ],
+  "D03172": [
+   "ngram"
+  ],
+  "D00948": [
+   "ngram"
+  ],
+  "D00341": [
+   "ngram"
+  ],
+  "D01619": [
+   "ngram"
+  ],
+  "D00001": [
+   "ngram"
+  ]
+ },
+ "Q19": {
+  "D00192": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00865": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00576": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D02858": [
+   "bm25",
+   "redirects"
+  ],
+  "D00369": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00911": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D03360": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D01965": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D03359": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D02351": [
+   "bm25",
+   "redirects"
+  ],
+  "D01166": [
+   "llm"
+  ],
+  "D01164": [
+   "llm"
+  ],
+  "D00273": [
+   "llm"
+  ],
+  "D01573": [
+   "llm"
+  ],
+  "D00127": [
+   "llm"
+  ],
+  "D01121": [
+   "llm"
+  ],
+  "D01132": [
+   "llm"
+  ],
+  "D01571": [
+   "llm"
+  ],
+  "D00274": [
+   "llm"
+  ],
+  "D03348": [
+   "ngram"
+  ],
+  "D03358": [
+   "ngram"
+  ]
+ },
+ "Q20": {
+  "D02220": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00348": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01566": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D02307": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D02248": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D01181": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00361": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00362": [
+   "bm25",
+   "redirects"
+  ],
+  "D00454": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00161": [
+   "bm25",
+   "redirects"
+  ],
+  "D00273": [
+   "llm",
+   "ngram"
+  ],
+  "D01164": [
+   "llm",
+   "ngram"
+  ],
+  "D00349": [
+   "llm"
+  ],
+  "D00132": [
+   "llm"
+  ],
+  "D02215": [
+   "ngram"
+  ]
+ },
+ "Q21": {
+  "D00658": [
+   "bm25",
+   "redirects"
+  ],
+  "D00365": [
+   "bm25",
+   "redirects"
+  ],
+  "D01293": [
+   "bm25",
+   "redirects"
+  ],
+  "D01571": [
+   "bm25",
+   "redirects"
+  ],
+  "D00062": [
+   "bm25",
+   "redirects"
+  ],
+  "D00050": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00075": [
+   "bm25",
+   "redirects"
+  ],
+  "D00145": [
+   "bm25",
+   "redirects"
+  ],
+  "D00064": [
+   "bm25",
+   "redirects"
+  ],
+  "D01939": [
+   "bm25",
+   "redirects"
+  ],
+  "D00797": [
+   "llm",
+   "ngram"
+  ],
+  "D00817": [
+   "llm"
+  ],
+  "D01246": [
+   "llm"
+  ],
+  "D00985": [
+   "llm"
+  ],
+  "D03348": [
+   "llm"
+  ],
+  "D01279": [
+   "llm"
+  ],
+  "D00897": [
+   "llm"
+  ],
+  "D01336": [
+   "llm"
+  ],
+  "D00168": [
+   "llm"
+  ],
+  "D00484": [
+   "ngram"
+  ],
+  "D00447": [
+   "ngram"
+  ],
+  "D00394": [
+   "ngram"
+  ],
+  "D00462": [
+   "ngram"
+  ],
+  "D00477": [
+   "ngram"
+  ],
+  "D00381": [
+   "ngram"
+  ],
+  "D00535": [
+   "ngram"
+  ],
+  "D00367": [
+   "ngram"
+  ],
+  "D00373": [
+   "ngram"
+  ]
+ },
+ "Q22": {
+  "D00347": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00133": [
+   "bm25",
+   "redirects"
+  ],
+  "D01279": [
+   "bm25",
+   "redirects"
+  ],
+  "D00925": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00646": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D02276": [
+   "bm25",
+   "redirects"
+  ],
+  "D02892": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D01949": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00767": [
+   "bm25",
+   "redirects"
+  ],
+  "D03205": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00919": [
+   "llm"
+  ],
+  "D00213": [
+   "llm"
+  ],
+  "D02342": [
+   "llm"
+  ],
+  "D02444": [
+   "llm"
+  ],
+  "D01470": [
+   "llm"
+  ],
+  "D00929": [
+   "llm"
+  ],
+  "D02200": [
+   "llm"
+  ],
+  "D01371": [
+   "ngram"
+  ],
+  "D01821": [
+   "ngram"
+  ],
+  "D01188": [
+   "ngram"
+  ],
+  "D02294": [
+   "ngram"
+  ],
+  "D02848": [
+   "ngram"
+  ]
+ },
+ "Q23": {
+  "D00247": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00248": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00226": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00222": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00930": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00337": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00133": [
+   "bm25",
+   "ngram"
+  ],
+  "D03294": [
+   "bm25",
+   "ngram"
+  ],
+  "D00266": [
+   "bm25"
+  ],
+  "D02770": [
+   "bm25",
+   "ngram"
+  ],
+  "D00219": [
+   "llm",
+   "redirects"
+  ],
+  "D00238": [
+   "llm",
+   "redirects"
+  ],
+  "D02021": [
+   "llm"
+  ],
+  "D01201": [
+   "llm"
+  ],
+  "D02524": [
+   "ngram"
+  ],
+  "D01218": [
+   "ngram"
+  ],
+  "D00228": [
+   "redirects"
+  ],
+  "D00239": [
+   "redirects"
+  ]
+ },
+ "Q24": {
+  "D00351": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01929": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01939": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00991": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01933": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01931": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00593": [
+   "bm25"
+  ],
+  "D00400": [
+   "bm25"
+  ],
+  "D00459": [
+   "bm25"
+  ],
+  "D00401": [
+   "bm25"
+  ],
+  "D01936": [
+   "llm",
+   "redirects"
+  ],
+  "D00384": [
+   "llm",
+   "redirects"
+  ],
+  "D01928": [
+   "llm",
+   "redirects"
+  ],
+  "D01935": [
+   "llm",
+   "redirects"
+  ],
+  "D00342": [
+   "ngram"
+  ],
+  "D01255": [
+   "ngram"
+  ],
+  "D01258": [
+   "ngram"
+  ],
+  "D02855": [
+   "ngram"
+  ]
+ },
+ "Q25": {
+  "D00797": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00384": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00392": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00058": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00817": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00186": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00556": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01277": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00445": [
+   "bm25",
+   "redirects"
+  ],
+  "D00541": [
+   "bm25",
+   "redirects"
+  ],
+  "D00908": [
+   "llm",
+   "ngram"
+  ],
+  "D00372": [
+   "llm",
+   "ngram"
+  ],
+  "D00059": [
+   "ngram"
+  ],
+  "D00133": [
+   "ngram"
+  ],
+  "D00190": [
+   "ngram"
+  ]
+ },
+ "Q26": {
+  "D00135": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00114": [
+   "bm25",
+   "ngram"
+  ],
+  "D00136": [
+   "bm25",
+   "redirects"
+  ],
+  "D00134": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00157": [
+   "bm25"
+  ],
+  "D00118": [
+   "bm25",
+   "ngram"
+  ],
+  "D00141": [
+   "bm25"
+  ],
+  "D00158": [
+   "bm25",
+   "ngram"
+  ],
+  "D00335": [
+   "bm25",
+   "llm",
+   "ngram"
+  ],
+  "D00104": [
+   "bm25"
+  ],
+  "D01223": [
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D02889": [
+   "llm",
+   "redirects"
+  ],
+  "D00153": [
+   "llm",
+   "redirects"
+  ],
+  "D00252": [
+   "llm",
+   "redirects"
+  ],
+  "D00111": [
+   "llm",
+   "redirects"
+  ],
+  "D00261": [
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D02888": [
+   "llm",
+   "redirects"
+  ],
+  "D01256": [
+   "ngram"
+  ],
+  "D00908": [
+   "ngram"
+  ]
+ },
+ "Q27": {
+  "D00281": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00903": [
+   "bm25",
+   "llm"
+  ],
+  "D00236": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00277": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00238": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00224": [
+   "bm25",
+   "llm",
+   "ngram"
+  ],
+  "D00902": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00261": [
+   "bm25"
+  ],
+  "D00922": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D01255": [
+   "bm25",
+   "ngram"
+  ],
+  "D00222": [
+   "llm",
+   "redirects"
+  ],
+  "D00241": [
+   "llm",
+   "redirects"
+  ],
+  "D00227": [
+   "llm",
+   "redirects"
+  ],
+  "D00926": [
+   "llm"
+  ],
+  "D00927": [
+   "ngram"
+  ],
+  "D00301": [
+   "ngram"
+  ],
+  "D00218": [
+   "redirects"
+  ]
+ },
+ "Q28": {
+  "D02168": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01956": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01331": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D02157": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01741": [
+   "bm25"
+  ],
+  "D01323": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D02127": [
+   "bm25"
+  ],
+  "D01358": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D01981": [
+   "bm25"
+  ],
+  "D01299": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00167": [
+   "llm"
+  ],
+  "D00301": [
+   "llm"
+  ],
+  "D00276": [
+   "llm"
+  ],
+  "D01072": [
+   "llm"
+  ],
+  "D01767": [
+   "ngram",
+   "redirects"
+  ],
+  "D03013": [
+   "ngram",
+   "redirects"
+  ],
+  "D01607": [
+   "ngram",
+   "redirects"
+  ]
+ },
+ "Q29": {
+  "D02392": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01262": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D02393": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D02372": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D01281": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D02380": [
+   "bm25",
+   "redirects"
+  ],
+  "D02626": [
+   "bm25",
+   "redirects"
+  ],
+  "D02627": [
+   "bm25",
+   "redirects"
+  ],
+  "D01963": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D02398": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D02381": [
+   "llm"
+  ],
+  "D02382": [
+   "llm"
+  ],
+  "D02399": [
+   "llm"
+  ],
+  "D02397": [
+   "llm"
+  ],
+  "D02940": [
+   "ngram"
+  ],
+  "D02862": [
+   "ngram"
+  ],
+  "D03260": [
+   "ngram"
+  ],
+  "D03070": [
+   "ngram"
+  ],
+  "D00012": [
+   "ngram"
+  ],
+  "D00934": [
+   "ngram"
+  ]
+ },
+ "Q30": {
+  "D00267": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00748": [
+   "bm25",
+   "redirects"
+  ],
+  "D02842": [
+   "bm25",
+   "redirects"
+  ],
+  "D01549": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D00182": [
+   "bm25",
+   "llm",
+   "ngram",
+   "redirects"
+  ],
+  "D03067": [
+   "bm25",
+   "ngram",
+   "redirects"
+  ],
+  "D00075": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00924": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D00085": [
+   "bm25",
+   "llm",
+   "redirects"
+  ],
+  "D01259": [
+   "bm25",
+   "redirects"
+  ],
+  "D00287": [
+   "llm",
+   "ngram"
+  ],
+  "D02380": [
+   "llm"
+  ],
+  "D00971": [
+   "llm"
+  ],
+  "D02176": [
+   "llm",
+   "ngram"
+  ],
+  "D01080": [
+   "ngram"
+  ],
+  "D03135": [
+   "ngram"
+  ],
+  "D01257": [
+   "ngram"
+  ],
+  "D01964": [
+   "ngram"
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+You are helping with a search experiment about Boston-area transportation.
+
+For each query below, find every informal name in it: nicknames, shortened names,
+abbreviations, rider shorthand, former names, and misspellings. Rewrite the query by
+KEEPING all of its original words and ADDING the official name of each informal term
+at the end. Do not add any other information, such as station lists, route numbers,
+or explanations. If a query has no informal terms, repeat it unchanged.
+
+Return ONLY the lines below, one per query, as: qid<TAB>expanded query
+No header, no commentary, no numbering beyond the qid.

@@ -1,0 +1,60 @@
+# Extra pages, one URL per line. Lines starting with # are ignored.
+# Pages from the progress report judgments are included, both relevant pages
+# and the 0s, which act as realistic distractors.
+ 
+# ---------- Progress report pages (Q1-Q10) ----------
+# Q1
+https://caughtinsouthie.com/news-politics/mbta-announces-some-changes-coming-to-the-southie-bus-routes/
+https://www.rome2rio.com/s/Brookline/Boston
+https://www.dana-farber.org/locations/longwood/public-transportation
+# Q2 (the first two are dynamic; check collect_log.txt for EXTRA EMPTY)
+https://delayedtrains.com/mbta/blue
+https://dashboard.transitmatters.org/blue/delays/?startDate=2025-11-13&endDate=2026-11-13
+https://www.wmata.com/ridertools/line/blue/status
+# Q3 (mbta.com/alerts/subway is listed below)
+https://www.elevatoruptime.com/map
+https://www.universalhub.com/2024/some-orange-line-riders-got-home-later-service-was
+# Q4
+https://www.istheelevatorworking.com/boston/stations/government-center
+https://www.access-board.gov/ada/guides/chapter-4-elevators-and-platform-lifts/
+# Q5
+https://www.beta-inc.com/projects/commonwealth-avenue-improvements-cap-2a/
+https://www.boston.gov/departments/transportation/project/commonwealth-avenue-bu-east-bike-lanes
+# Q6 (mbta.com/schedules/Green-D/line is already crawled)
+https://moovitapp.com/index/en/public_transit-lines-Boston_MA-141-5911
+# Q7
+https://www.mass.gov/allston-multimodal-transportation-project
+https://walkmass.org/allstonmultimodal/
+# Q8 (mbta.com/stops/place-prmnl is already crawled)
+https://www.prudentialcenter.com/visit/
+https://www.brooklinema.gov/154/MBTA-Greenline
+# Q9 (the Wikipedia article is already collected)
+https://grokipedia.com/page/scollay
+# Q10 (the crawler gets the line page, not the timetable)
+https://www.mbta.com/schedules/CR-Worcester/timetable
+https://www.mrta.us/schedule-map/worcester-commuter/
+ 
+# ---------- Pages for the other queries ----------
+# City of Boston transportation pages
+https://www.boston.gov/departments/transportation
+
+# mass.gov: RMV (for Q17) and highway/bridge projects (Q7)
+https://www.mass.gov/orgs/massachusetts-registry-of-motor-vehicles
+https://www.mass.gov/allston-multimodal-project
+
+# MBTA pages not reached by station/route crawling
+https://www.mbta.com/alerts/subway
+https://www.mbta.com/accessibility
+https://www.mbta.com/projects
+
+# Q17: Leominster RMV
+https://www.mass.gov/locations/leominster-rmv-service-center
+https://www.dmv.com/ma/massachusetts/dmv-office/leominster-rmv-service-center
+https://www.mass.gov/locations/leominster-aaa-limited-rmv-services
+
+# Q15: RL shuttles
+https://www.cambridgema.gov/departments/transportation/news/2026/06/redlineclosure2026
+https://cambridgema.gov/streetsandtransportation/redlineclosures2026
+https://www.cambridgema.gov/Departments/transportation/News/2025/07/july2025redlineclosure
+https://www.wbur.org/news/2026/11/20/mbta-shutdown-2027-schedule-phil-eng
+https://mass.streetsblog.org/2024/11/05/6-day-service-interruption-near-jfk-umass-aims-to-fix-the-last-slow-zones-on-the-red-line
